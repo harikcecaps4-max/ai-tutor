@@ -3,3 +3,4 @@ data/*/
 .env
 __pycache__/
 Sound.pdf
+.DS_Store
