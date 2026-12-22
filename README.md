@@ -2,6 +2,8 @@
 
 Upload a chapter PDF and ask questions. The tutor answers from the chapter and shows at most one matching diagram. It runs locally with Ollama, with no paid API.
 
+## Watch the demo https://drive.google.com/file/d/1kL_23nG0gKwuEHjoN1TO_M5345q_7F5_/view?usp=sharing
+
 ## Run it
 
 Needs Python 3.10+ (tested on 3.12) and [Ollama](https://ollama.com).
